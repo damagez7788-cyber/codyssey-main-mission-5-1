@@ -1,0 +1,14 @@
+test_quoted_values_and_invalid_quotes (test_store.Commands.test_quoted_values_and_invalid_quotes) ... ok
+test_six_and_error (test_store.Commands.test_six_and_error) ... ok
+test_collision_delete_and_resize (test_store.Structures.test_collision_delete_and_resize) ... ok
+test_forbidden_containers_and_hash (test_store.Structures.test_forbidden_containers_and_hash) ... ok
+test_heap (test_store.Structures.test_heap) ... ok
+test_list_middle_and_move (test_store.Structures.test_list_middle_and_move) ... ok
+test_map_random_against_reference (test_store.Structures.test_map_random_against_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.044s
+
+OK
+
+Exit code: 0

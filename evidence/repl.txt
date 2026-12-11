@@ -1,0 +1,23 @@
+Actual input:
+SET name "강 준권"
+GET name
+EXISTS name
+DBSIZE
+KEYS
+DEL name
+GET name
+Oops
+gEt
+quit
+
+Actual output:
+mini-redis> OK
+mini-redis> "강 준권"
+mini-redis> (integer) 1
+mini-redis> (integer) 1
+mini-redis> 1) "name"
+mini-redis> (integer) 1
+mini-redis> (nil)
+mini-redis> (error) ERR unknown command 'Oops'
+mini-redis> (error) ERR wrong number of arguments for 'gEt' command
+mini-redis> 
