@@ -3,6 +3,26 @@
 코디세이 본과정 5-1. Python 3.10 이상, 표준 라이브러리만 사용합니다.
 네트워크 서버나 실제 Redis 호환 전체 구현은 아닙니다.
 
+## 과제 목표와 확인 위치
+
+아래는 과제에서 연습하는 내용을 구현과 실행 기록에 연결한 설명입니다. 각 항목 끝에서 평가자에게 보여줄 자료를 바로 열 수 있습니다.
+
+### 1. 키로 값을 저장하고 찾기
+
+키는 값을 찾는 이름표입니다. `SET`으로 저장하고 `GET`으로 읽고 `DEL`로 지웁니다. 해시 맵은 이름표를 저장 위치로 바꿔 전체 자료를 처음부터 훑는 일을 줄입니다.
+
+**평가자에게 보여줄 곳**
+
+명령 실행 기록의 저장과 조회 결과를 보여줍니다. [해시 맵 구현](https://github.com/damagez7788-cyber/codyssey-main-mission-5-1/blob/main/hash_map.py) · [실제 명령 기록](https://github.com/damagez7788-cyber/codyssey-main-mission-5-1/blob/main/evidence/repl.txt#L13-L15)
+
+### 2. 해시가 겹칠 때 처리하고 자료구조 비교하기
+
+서로 다른 키가 같은 위치로 계산되는 일을 충돌이라고 합니다. 해시 맵은 같은 위치에 속한 자료에서 정확한 키를 찾아 원하는 값을 고릅니다. 자료가 늘 때 순차 검색과 어떻게 달라지는지 비교했습니다.
+
+**평가자에게 보여줄 곳**
+
+해시 맵 코드와 비교 기록을 보여줍니다. [비교 기록](https://github.com/damagez7788-cyber/codyssey-main-mission-5-1/blob/main/evidence/hash-comparison.md?plain=1#L3-L10) · [자료구조 실행 기록](https://github.com/damagez7788-cyber/codyssey-main-mission-5-1/blob/main/evidence/structures.txt)
+
 ## 실행과 확인
 
 ```sh
